@@ -1,0 +1,40 @@
+# Placeholder address, set the real one when the site is published.
+baseURL = 'https://example.org/'
+title = 'STM32 Lab'
+theme = 'PaperMod'
+
+defaultContentLanguage = 'de'
+# Every language gets its own folder: /de/ and /en/.
+defaultContentLanguageInSubdir = true
+
+[params]
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+
+[languages.de]
+  label = 'Deutsch'
+  locale = 'de-DE'
+  weight = 1
+  contentDir = 'content/de'
+  title = 'STM32 Lab'
+  [languages.de.params]
+    description = 'STM32 Treiber auf Registerebene, Schritt für Schritt'
+  [[languages.de.menus.main]]
+    name = 'Folgen'
+    pageRef = '/posts'
+    weight = 10
+
+[languages.en]
+  label = 'English'
+  locale = 'en-US'
+  weight = 2
+  contentDir = 'content/en'
+  title = 'STM32 Lab'
+  [languages.en.params]
+    description = 'STM32 register-level drivers, step by step'
+  [[languages.en.menus.main]]
+    name = 'Episodes'
+    pageRef = '/posts'
+    weight = 10
