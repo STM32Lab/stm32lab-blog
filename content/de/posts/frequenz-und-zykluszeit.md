@@ -3,6 +3,9 @@ title: "Von MHz zu Nanosekunden: Frequenz und Zykluszeit"
 date: 2026-12-17
 draft: false
 translationKey: "frequency-cycle-time"
+params:
+  # Internal number, matches the local folder with the sources. Not shown on the page.
+  nr: "001"
 description: "Frequenzen in Zykluszeiten umrechnen, mit Beispielen für den STM32F103: Flash, SysTick, Timer, UART und Zeitmessung."
 tags: ["STM32F103", "Takt", "Grundlagen"]
 math:

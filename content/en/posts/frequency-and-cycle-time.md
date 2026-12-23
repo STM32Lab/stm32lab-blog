@@ -3,6 +3,9 @@ title: "From MHz to Nanoseconds: Frequency and Cycle Time"
 date: 2026-12-17
 draft: false
 translationKey: "frequency-cycle-time"
+params:
+  # Internal number, matches the local folder with the sources. Not shown on the page.
+  nr: "001"
 description: "Converting frequencies to cycle times, with examples for the STM32F103: flash, SysTick, timers, UART and measuring time."
 tags: ["STM32F103", "Clock", "Basics"]
 math:
