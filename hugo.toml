@@ -1,17 +1,28 @@
 # Placeholder address, set the real one when the site is published.
 baseURL = 'https://example.org/'
 title = 'STM32 Lab'
-theme = 'PaperMod'
+theme = 'LoveIt'
 
 defaultContentLanguage = 'de'
 # Every language gets its own folder: /de/ and /en/.
 defaultContentLanguageInSubdir = true
 
+# Settings for all languages. LoveIt would show "My cool site" and "xxxx" otherwise.
 [params]
-  defaultTheme = 'auto'
-  ShowReadingTime = true
-  ShowCodeCopyButtons = true
-  ShowToc = true
+  title = 'STM32 Lab'
+  [params.author]
+    name = 'STM32 Lab'
+  [params.header.title]
+    name = 'STM32 Lab'
+  [params.app]
+    title = 'STM32 Lab'
+  [params.home.profile]
+    title = 'STM32 Lab'
+  [params.footer]
+    since = 2026
+  # GitHub icon under the title, links to https://github.com/STM32Lab
+  [params.social]
+    GitHub = 'STM32Lab'
 
 [languages.de]
   label = 'Deutsch'
@@ -20,11 +31,10 @@ defaultContentLanguageInSubdir = true
   contentDir = 'content/de'
   title = 'STM32 Lab'
   [languages.de.params]
-    description = 'STM32 Treiber auf Registerebene, Schritt für Schritt'
-  [[languages.de.menus.main]]
-    name = 'Folgen'
-    pageRef = '/posts'
-    weight = 10
+    description = 'STM32 und ARM auf Registerebene'
+    [languages.de.params.home.profile]
+      # The line that is typed out under the title.
+      subtitle = 'Low-Level-Firmware'
 
 [languages.en]
   label = 'English'
@@ -33,8 +43,6 @@ defaultContentLanguageInSubdir = true
   contentDir = 'content/en'
   title = 'STM32 Lab'
   [languages.en.params]
-    description = 'STM32 register-level drivers, step by step'
-  [[languages.en.menus.main]]
-    name = 'Episodes'
-    pageRef = '/posts'
-    weight = 10
+    description = 'STM32 and ARM at register level'
+    [languages.en.params.home.profile]
+      subtitle = 'Low-level firmware'
