@@ -1,0 +1,10 @@
+/* Center Mermaid diagrams in the text column. */
+.mermaid {
+  text-align: center;
+}
+
+.mermaid svg {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}

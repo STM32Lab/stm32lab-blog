@@ -7,6 +7,11 @@ defaultContentLanguage = 'de'
 # Every language gets its own folder: /de/ and /en/.
 defaultContentLanguageInSubdir = true
 
+# Posts use # for chapters and ## for sections, list both in the table of contents.
+[markup.tableOfContents]
+  startLevel = 1
+  endLevel = 3
+
 # Settings for all languages. LoveIt would show "My cool site" and "xxxx" otherwise.
 [params]
   title = 'STM32 Lab'
@@ -23,6 +28,9 @@ defaultContentLanguageInSubdir = true
   # GitHub icon under the title, links to https://github.com/STM32Lab
   [params.social]
     GitHub = 'STM32Lab'
+  # Own styles, plain CSS (LoveIt's _custom.scss would need Dart Sass).
+  [params.page.library.css]
+    custom = 'css/custom.css'
 
 [languages.de]
   label = 'Deutsch'
