@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="555" viewBox="0 0 1200 555" role="img" aria-labelledby="title desc">
+<title id="title">Eine Millisekunde, drei Durchläufe</title>
+<desc id="desc">Die Deadline liegt bei 750 Mikrosekunden. A endet bei 700, B bei 780 und C bei 680 Mikrosekunden. Nur B verfehlt die Frist.</desc>
+<rect width="1200" height="555" rx="14" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172b42">
+<text x="40" y="47" text-anchor="start" fill="#172b42" font-weight="700" font-size="32">Wann liegt der Stellwert vor?</text>
+<rect x="42" y="77" width="24" height="19" fill="#cdd9e7"/>
+<text x="77" y="95" text-anchor="start" fill="#172b42" font-weight="400" font-size="21">Startverzögerung</text>
+<rect x="304" y="77" width="24" height="19" fill="#235899"/>
+<text x="339" y="95" text-anchor="start" fill="#172b42" font-weight="400" font-size="21">Regler</text>
+<rect x="452" y="77" width="24" height="19" fill="#ffbf5b"/>
+<text x="487" y="95" text-anchor="start" fill="#172b42" font-weight="400" font-size="21">Interrupt</text>
+<text x="850" y="95" text-anchor="middle" fill="#b42335" font-weight="700" font-size="22">Deadline</text>
+<text x="1087" y="95" text-anchor="middle" fill="#41536b" font-weight="400" font-size="20">Nächste Freigabe</text>
+<path d="M100,116 L100,477" stroke="#8195a9" stroke-width="2" stroke-dasharray="none"/>
+<text x="100" y="513" text-anchor="middle" fill="#455870" font-weight="400" font-size="20">0</text>
+<path d="M200,116 L200,477" stroke="#d2dde9" stroke-width="1" stroke-dasharray="none"/>
+<text x="200" y="513" text-anchor="middle" fill="#455870" font-weight="400" font-size="20">100</text>
+<path d="M300,116 L300,477" stroke="#d2dde9" stroke-width="1" stroke-dasharray="none"/>
+<text x="300" y="513" text-anchor="middle" fill="#455870" font-weight="400" font-size="20">200</text>
+<path d="M400,116 L400,477" stroke="#d2dde9" stroke-width="1" stroke-dasharray="none"/>
+<text x="400" y="513" text-anchor="middle" fill="#455870" font-weight="400" font-size="20">300</text>
+<path d="M500,116 L500,477" stroke="#d2dde9" stroke-width="1" stroke-dasharray="none"/>
+<text x="500" y="513" text-anchor="middle" fill="#455870" font-weight="400" font-size="20">400</text>
+<path d="M600,116 L600,477" stroke="#d2dde9" stroke-width="1" stroke-dasharray="none"/>
+<text x="600" y="513" text-anchor="middle" fill="#455870" font-weight="400" font-size="20">500</text>
+<path d="M700,116 L700,477" stroke="#d2dde9" stroke-width="1" stroke-dasharray="none"/>
+<text x="700" y="513" text-anchor="middle" fill="#455870" font-weight="400" font-size="20">600</text>
+<path d="M800,116 L800,477" stroke="#d2dde9" stroke-width="1" stroke-dasharray="none"/>
+<text x="800" y="513" text-anchor="middle" fill="#455870" font-weight="400" font-size="20">700</text>
+<path d="M900,116 L900,477" stroke="#d2dde9" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1000,116 L1000,477" stroke="#d2dde9" stroke-width="1" stroke-dasharray="none"/>
+<text x="1000" y="513" text-anchor="middle" fill="#455870" font-weight="400" font-size="20">900</text>
+<path d="M1100,116 L1100,477" stroke="#8195a9" stroke-width="2" stroke-dasharray="none"/>
+<text x="1100" y="513" text-anchor="middle" fill="#455870" font-weight="400" font-size="20">1000</text>
+<text x="1150" y="513" text-anchor="start" fill="#172b42" font-weight="400" font-size="21">µs</text>
+<text x="53" y="176" text-anchor="middle" fill="#172b42" font-weight="700" font-size="30">A</text>
+<rect x="100" y="137" width="100" height="60" fill="#cdd9e7"/>
+<text x="150.0" y="176" text-anchor="middle" fill="#172b42" font-weight="700" font-size="22">100</text>
+<rect x="200" y="137" width="600" height="60" fill="#235899"/>
+<text x="500.0" y="176" text-anchor="middle" fill="white" font-weight="700" font-size="22">600</text>
+<path d="M800,197 L800,215" stroke="#087557" stroke-width="3" stroke-dasharray="none"/>
+<path d="M800,215 L850,215" stroke="#087557" stroke-width="3" stroke-dasharray="none"/>
+<text x="793" y="232" text-anchor="end" fill="#087557" font-weight="700" font-size="20">700 µs</text>
+<text x="902" y="174" text-anchor="start" fill="#087557" font-weight="700" font-size="21">+50 µs Reserve</text>
+<text x="53" y="300" text-anchor="middle" fill="#172b42" font-weight="700" font-size="30">B</text>
+<rect x="100" y="261" width="100" height="60" fill="#cdd9e7"/>
+<text x="150.0" y="300" text-anchor="middle" fill="#172b42" font-weight="700" font-size="22">100</text>
+<rect x="200" y="261" width="250" height="60" fill="#235899"/>
+<text x="325.0" y="300" text-anchor="middle" fill="white" font-weight="700" font-size="22">250</text>
+<rect x="450" y="261" width="80" height="60" fill="#ffbf5b"/>
+<text x="490.0" y="300" text-anchor="middle" fill="#172b42" font-weight="700" font-size="22">80</text>
+<rect x="530" y="261" width="350" height="60" fill="#235899"/>
+<text x="705.0" y="300" text-anchor="middle" fill="white" font-weight="700" font-size="22">350</text>
+<path d="M880,321 L880,339" stroke="#b42335" stroke-width="3" stroke-dasharray="none"/>
+<path d="M880,339 L850,339" stroke="#b42335" stroke-width="3" stroke-dasharray="none"/>
+<text x="833" y="356" text-anchor="end" fill="#b42335" font-weight="700" font-size="20">780 µs</text>
+<text x="902" y="298" text-anchor="start" fill="#b42335" font-weight="700" font-size="21">−30 µs Reserve</text>
+<text x="53" y="424" text-anchor="middle" fill="#172b42" font-weight="700" font-size="30">C</text>
+<rect x="100" y="385" width="100" height="60" fill="#cdd9e7"/>
+<text x="150.0" y="424" text-anchor="middle" fill="#172b42" font-weight="700" font-size="22">100</text>
+<rect x="200" y="385" width="250" height="60" fill="#235899"/>
+<text x="325.0" y="424" text-anchor="middle" fill="white" font-weight="700" font-size="22">250</text>
+<rect x="450" y="385" width="80" height="60" fill="#ffbf5b"/>
+<text x="490.0" y="424" text-anchor="middle" fill="#172b42" font-weight="700" font-size="22">80</text>
+<rect x="530" y="385" width="250" height="60" fill="#235899"/>
+<text x="655.0" y="424" text-anchor="middle" fill="white" font-weight="700" font-size="22">250</text>
+<path d="M780,445 L780,463" stroke="#087557" stroke-width="3" stroke-dasharray="none"/>
+<path d="M780,463 L850,463" stroke="#087557" stroke-width="3" stroke-dasharray="none"/>
+<text x="773" y="480" text-anchor="end" fill="#087557" font-weight="700" font-size="20">680 µs</text>
+<text x="902" y="422" text-anchor="start" fill="#087557" font-weight="700" font-size="21">+70 µs Reserve</text>
+<path d="M850,105 L850,483" stroke="#b42335" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="850" y="513" text-anchor="middle" fill="#b42335" font-weight="700" font-size="21">750</text>
+</g></svg>
