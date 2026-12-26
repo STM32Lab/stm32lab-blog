@@ -173,6 +173,8 @@ Die Angabe ist nicht die Frequenz, mit der der Pin schaltet. Sie sagt, für welc
 
 *Die Werte gelten bei 50 pF Last, bei 50 MHz für 30 pF und mindestens 2,7 V.*
 
+Wie sich die drei Einstellungen in der Praxis verhalten, zeigt eine eigene Messreihe am STM32F103C6 [5]. Gemessen wurde an PB1, bei Taktfrequenzen von 8 bis 72 MHz. Oszilloskopdaten, Firmware und Auswertung sind frei verfügbar.
+
 Steile Flanken braucht nur, wer schnelle Signale ausgibt. Sonst bringen sie eher Störungen. Eine sinnvolle Regel ist: so langsam wie möglich, so schnell wie nötig. Für eine LED reichen 2 MHz.
 
 {{< admonition warning "PC13 ist ein besonderer Pin" >}}
@@ -321,3 +323,4 @@ Schritt 2 wird gern vergessen. `ODR` steht nach dem Reset auf 0. Wird PC13 ohne 
 2. ST: [RM0008, Rev 21](https://www.st.com/resource/en/reference_manual/rm0008-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf), Takte nach dem Reset S. 49, Clock-Gating S. 73, HSI als Systemtakt S. 97, Lesen ohne Takt und RCC_APB2ENR S. 112 bis 114, GPIO nach dem Reset und Tabellen 20 und 21 S. 161, GPIOx_CRL und GPIOx_CRH S. 171 und 172, GPIOx_ODR und GPIOx_BSRR S. 173, Debug-Schnittstelle nach dem Reset S. 184
 3. ST: [DS5319, Rev 20, Datenblatt STM32F103x8/xB](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf), Grenzen von PC13 bis PC15 S. 33 und 64, Stromaufnahme der Peripherie S. 49 und 50 (Tabelle 19), Flankenzeiten S. 65 (Tabelle 38)
 4. STM32duino: [Arduino Core STM32, Version 2.12.0](https://github.com/stm32duino/Arduino_Core_STM32/tree/2.12.0), [`pinMode()`](https://github.com/stm32duino/Arduino_Core_STM32/blob/2.12.0/cores/arduino/wiring_digital.c), [`pin_function()`](https://github.com/stm32duino/Arduino_Core_STM32/blob/2.12.0/libraries/SrcWrapper/src/stm32/pinmap.c), [LL-Funktionen](https://github.com/stm32duino/Arduino_Core_STM32/blob/2.12.0/system/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_gpio.h), [Takt der Bluepill](https://github.com/stm32duino/Arduino_Core_STM32/blob/2.12.0/variants/STM32F1xx/F103C8T_F103CB%28T-U%29/variant_PILL_F103Cx.cpp)
+5. Pavel Pys: [Experimental Characterization of GPIO Switching](https://doi.org/10.5281/zenodo.22958959), Zenodo 2026, Datensatz und Bericht, CC BY 4.0

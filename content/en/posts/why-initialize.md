@@ -173,6 +173,8 @@ This is not the frequency at which the pin switches. It says which frequency the
 
 *The values apply to a load of 50 pF, for 50 MHz to 30 pF and at least 2.7 V.*
 
+How the three settings behave in practice is shown by a separate series of measurements on the STM32F103C6, made by the author of this blog [5]. The measurements were taken on PB1, at clock frequencies from 8 to 72 MHz. Oscilloscope data, firmware and analysis are freely available.
+
 Steep edges are only needed for fast signals. Otherwise they are more likely to cause interference. A sensible rule is: as slow as possible, as fast as necessary. For an LED, 2 MHz is enough.
 
 {{< admonition warning "PC13 is a special pin" >}}
@@ -321,3 +323,4 @@ Step 2 is easily forgotten. `ODR` is 0 after reset. If PC13 becomes an output wi
 2. ST: [RM0008, Rev 21](https://www.st.com/resource/en/reference_manual/rm0008-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf), clocks after reset p. 49, clock gating p. 73, HSI as system clock p. 97, reading without a clock and RCC_APB2ENR p. 112 to 114, GPIO after reset and tables 20 and 21 p. 161, GPIOx_CRL and GPIOx_CRH p. 171 and 172, GPIOx_ODR and GPIOx_BSRR p. 173, debug interface after reset p. 184
 3. ST: [DS5319, Rev 20, datasheet STM32F103x8/xB](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf), limits of PC13 to PC15 p. 33 and 64, peripheral current consumption p. 49 and 50 (table 19), edge times p. 65 (table 38)
 4. STM32duino: [Arduino Core STM32, version 2.12.0](https://github.com/stm32duino/Arduino_Core_STM32/tree/2.12.0), [`pinMode()`](https://github.com/stm32duino/Arduino_Core_STM32/blob/2.12.0/cores/arduino/wiring_digital.c), [`pin_function()`](https://github.com/stm32duino/Arduino_Core_STM32/blob/2.12.0/libraries/SrcWrapper/src/stm32/pinmap.c), [LL functions](https://github.com/stm32duino/Arduino_Core_STM32/blob/2.12.0/system/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_gpio.h), [clock of the Blue Pill](https://github.com/stm32duino/Arduino_Core_STM32/blob/2.12.0/variants/STM32F1xx/F103C8T_F103CB%28T-U%29/variant_PILL_F103Cx.cpp)
+5. Pavel Pys: [Experimental Characterization of GPIO Switching](https://doi.org/10.5281/zenodo.22958959), Zenodo 2026, dataset and report, CC BY 4.0
