@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Structure of a CAN frame with one data byte</title>
+<desc id="desc">One start bit, 11 bits of ID, 7 bits for RTR and the control field, 8 data bits, 16 bits for the CRC, 2 bits for the acknowledge, the first of them from the receiver, and 7 bits end of frame, 52 bits in total. A gap of 3 bit times follows.</desc>
+<rect width="1000" height="300" rx="14" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172b42">
+<rect x="40" y="27" width="22" height="20" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="72" y="44" text-anchor="start" fill="#172b42" font-weight="400" font-size="20">Overhead</text>
+<rect x="205.6" y="27" width="22" height="20" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="237.6" y="44" text-anchor="start" fill="#172b42" font-weight="400" font-size="20">Payload</text>
+<rect x="359" y="27" width="22" height="20" rx="0" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="391" y="44" text-anchor="start" fill="#172b42" font-weight="400" font-size="20">Answer from the receiver</text>
+<rect x="41" y="90" width="14.5455" height="70" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="48.2727" y="134" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">1</text>
+<path d="M48.2727,166 L48.2727,182" fill="none" stroke="#455870" stroke-width="2" stroke-linejoin="round"/>
+<text x="48.2727" y="206" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">SOF</text>
+<rect x="57.5455" y="90" width="180" height="70" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="147.545" y="134" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">11</text>
+<path d="M147.545,166 L147.545,182" fill="none" stroke="#455870" stroke-width="2" stroke-linejoin="round"/>
+<text x="147.545" y="206" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">ID</text>
+<rect x="239.545" y="90" width="113.818" height="70" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="296.455" y="134" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">7</text>
+<path d="M296.455,166 L296.455,182" fill="none" stroke="#455870" stroke-width="2" stroke-linejoin="round"/>
+<text x="296.455" y="206" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">RTR +</text>
+<text x="296.455" y="230" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">control field</text>
+<rect x="355.364" y="90" width="130.364" height="70" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="420.545" y="134" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="23">8</text>
+<path d="M420.545,166 L420.545,182" fill="none" stroke="#455870" stroke-width="2" stroke-linejoin="round"/>
+<text x="420.545" y="206" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">Data</text>
+<text x="420.545" y="230" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">0x53</text>
+<rect x="487.727" y="90" width="262.727" height="70" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="619.091" y="134" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">16</text>
+<path d="M619.091,166 L619.091,182" fill="none" stroke="#455870" stroke-width="2" stroke-linejoin="round"/>
+<text x="619.091" y="206" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">CRC</text>
+<rect x="752.455" y="90" width="14.5455" height="70" rx="0" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="759.727" y="134" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">1</text>
+<path d="M768,166 L768,182" fill="none" stroke="#455870" stroke-width="2" stroke-linejoin="round"/>
+<text x="768" y="206" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">ACK</text>
+<rect x="769" y="90" width="14.5455" height="70" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="776.273" y="134" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">1</text>
+<rect x="785.545" y="90" width="113.818" height="70" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="842.455" y="134" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">7</text>
+<path d="M842.455,166 L842.455,182" fill="none" stroke="#455870" stroke-width="2" stroke-linejoin="round"/>
+<text x="842.455" y="206" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">End</text>
+<rect x="911.364" y="90" width="47.6364" height="70" rx="0" fill="#ffffff" stroke="#8195a9" stroke-width="2"/>
+<text x="935.182" y="134" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">3</text>
+<path d="M935.182,166 L935.182,182" fill="none" stroke="#455870" stroke-width="2" stroke-linejoin="round"/>
+<text x="935.182" y="206" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">Gap</text>
+<text x="40" y="276" text-anchor="start" fill="#455870" font-weight="400" font-size="19">Number in the field = number of bits. Frame 52, with gap 55 (without stuff bits)</text>
+</g>
+</svg>

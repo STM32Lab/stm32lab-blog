@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">The byte 0x53 over UART</title>
+<desc id="desc">The line idles high. After the start bit 0 come the data bits 1 1 0 0 1 0 1 0, least significant bit first, followed by the stop bit 1.</desc>
+<rect width="1000" height="330" rx="14" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172b42">
+<rect x="40" y="27" width="22" height="20" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="72" y="44" text-anchor="start" fill="#172b42" font-weight="400" font-size="20">Overhead</text>
+<rect x="205.6" y="27" width="22" height="20" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="237.6" y="44" text-anchor="start" fill="#172b42" font-weight="400" font-size="20">Payload</text>
+<path d="M40,118 L40,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="78.3333" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">Idle</text>
+<rect x="117.667" y="78" width="74.6667" height="36" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="155" y="103" text-anchor="middle" fill="#172b42" font-weight="700" font-size="21">0</text>
+<path d="M116.667,118 L116.667,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="155" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">Start</text>
+<rect x="194.333" y="78" width="74.6667" height="36" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="231.667" y="103" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="21">1</text>
+<path d="M193.333,118 L193.333,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="231.667" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">D0</text>
+<rect x="271" y="78" width="74.6667" height="36" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="308.333" y="103" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="21">1</text>
+<path d="M270,118 L270,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="308.333" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">D1</text>
+<rect x="347.667" y="78" width="74.6667" height="36" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="385" y="103" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="21">0</text>
+<path d="M346.667,118 L346.667,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="385" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">D2</text>
+<rect x="424.333" y="78" width="74.6667" height="36" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="461.667" y="103" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="21">0</text>
+<path d="M423.333,118 L423.333,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="461.667" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">D3</text>
+<rect x="501" y="78" width="74.6667" height="36" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="538.333" y="103" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="21">1</text>
+<path d="M500,118 L500,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="538.333" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">D4</text>
+<rect x="577.667" y="78" width="74.6667" height="36" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="615" y="103" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="21">0</text>
+<path d="M576.667,118 L576.667,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="615" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">D5</text>
+<rect x="654.333" y="78" width="74.6667" height="36" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="691.667" y="103" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="21">1</text>
+<path d="M653.333,118 L653.333,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="691.667" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">D6</text>
+<rect x="731" y="78" width="74.6667" height="36" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="768.333" y="103" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="21">0</text>
+<path d="M730,118 L730,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="768.333" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">D7</text>
+<rect x="807.667" y="78" width="74.6667" height="36" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="845" y="103" text-anchor="middle" fill="#172b42" font-weight="700" font-size="21">1</text>
+<path d="M806.667,118 L806.667,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="845" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">Stop</text>
+<path d="M883.333,118 L883.333,228" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="921.667" y="254" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">Idle</text>
+<path d="M40,130 L116.667,130 L116.667,215 L193.333,215 L193.333,130 L270,130  L346.667,130 L346.667,215 L423.333,215  L500,215 L500,130 L576.667,130 L576.667,215 L653.333,215 L653.333,130 L730,130 L730,215 L806.667,215 L806.667,130 L883.333,130  L960,130" fill="none" stroke="#172b42" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="155" cy="215" r="7" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<circle cx="231.667" cy="130" r="7" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<circle cx="308.333" cy="130" r="7" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<circle cx="385" cy="215" r="7" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<circle cx="461.667" cy="215" r="7" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<circle cx="538.333" cy="130" r="7" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<circle cx="615" cy="215" r="7" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<circle cx="691.667" cy="130" r="7" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<circle cx="768.333" cy="215" r="7" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<circle cx="845" cy="130" r="7" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<path d="M116.667,276 L116.667,290 M193.333,276 L193.333,290 M116.667,283 L193.333,283" fill="none" stroke="#172b42" stroke-width="2" stroke-linejoin="round"/>
+<text x="205.333" y="290" text-anchor="start" fill="#172b42" font-weight="400" font-size="19">1 bit = 8.68 µs at 115200 baud</text>
+<circle cx="584.333" cy="284" r="7" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<text x="600.333" y="290" text-anchor="start" fill="#172b42" font-weight="400" font-size="19">Sampled in the middle of the bit</text>
+</g>
+</svg>

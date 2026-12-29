@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+<title id="title">Das Byte 0x53 über I2C an die Adresse 0x48</title>
+<desc id="desc">Nach der Startbedingung folgen sieben Adressbits, das Schreibbit, die Bestätigung des Empfängers, acht Datenbits, eine zweite Bestätigung und die Stoppbedingung.</desc>
+<rect width="1000" height="360" rx="14" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172b42">
+<rect x="40" y="27" width="22" height="20" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="72" y="44" text-anchor="start" fill="#172b42" font-weight="400" font-size="20">Zusatzbits</text>
+<rect x="230" y="27" width="22" height="20" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="262" y="44" text-anchor="start" fill="#172b42" font-weight="400" font-size="20">Nutzdaten</text>
+<rect x="407.8" y="27" width="22" height="20" rx="0" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="439.8" y="44" text-anchor="start" fill="#172b42" font-weight="400" font-size="20">Antwort des Empfängers</text>
+<text x="30" y="172" text-anchor="start" fill="#172b42" font-weight="700" font-size="21">SDA</text>
+<text x="30" y="262" text-anchor="start" fill="#172b42" font-weight="700" font-size="21">SCL</text>
+<rect x="116" y="82" width="43" height="34" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="137.5" y="106" text-anchor="middle" fill="#172b42" font-weight="700" font-size="20">1</text>
+<path d="M115,120 L115,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="161" y="82" width="43" height="34" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="182.5" y="106" text-anchor="middle" fill="#172b42" font-weight="700" font-size="20">0</text>
+<path d="M160,120 L160,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="206" y="82" width="43" height="34" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="227.5" y="106" text-anchor="middle" fill="#172b42" font-weight="700" font-size="20">0</text>
+<path d="M205,120 L205,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="251" y="82" width="43" height="34" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="272.5" y="106" text-anchor="middle" fill="#172b42" font-weight="700" font-size="20">1</text>
+<path d="M250,120 L250,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="296" y="82" width="43" height="34" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="317.5" y="106" text-anchor="middle" fill="#172b42" font-weight="700" font-size="20">0</text>
+<path d="M295,120 L295,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="341" y="82" width="43" height="34" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="362.5" y="106" text-anchor="middle" fill="#172b42" font-weight="700" font-size="20">0</text>
+<path d="M340,120 L340,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="386" y="82" width="43" height="34" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="407.5" y="106" text-anchor="middle" fill="#172b42" font-weight="700" font-size="20">0</text>
+<path d="M385,120 L385,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="431" y="82" width="43" height="34" rx="0" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="452.5" y="106" text-anchor="middle" fill="#172b42" font-weight="700" font-size="20">0</text>
+<path d="M430,120 L430,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="476" y="82" width="43" height="34" rx="0" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="497.5" y="106" text-anchor="middle" fill="#172b42" font-weight="700" font-size="20">0</text>
+<path d="M475,120 L475,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="521" y="82" width="43" height="34" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="542.5" y="106" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">0</text>
+<path d="M520,120 L520,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="566" y="82" width="43" height="34" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="587.5" y="106" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">1</text>
+<path d="M565,120 L565,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="611" y="82" width="43" height="34" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="632.5" y="106" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">0</text>
+<path d="M610,120 L610,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="656" y="82" width="43" height="34" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="677.5" y="106" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">1</text>
+<path d="M655,120 L655,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="701" y="82" width="43" height="34" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="722.5" y="106" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">0</text>
+<path d="M700,120 L700,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="746" y="82" width="43" height="34" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="767.5" y="106" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">0</text>
+<path d="M745,120 L745,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="791" y="82" width="43" height="34" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="812.5" y="106" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">1</text>
+<path d="M790,120 L790,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="836" y="82" width="43" height="34" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="857.5" y="106" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">1</text>
+<path d="M835,120 L835,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="881" y="82" width="43" height="34" rx="0" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="902.5" y="106" text-anchor="middle" fill="#172b42" font-weight="700" font-size="20">0</text>
+<path d="M880,120 L880,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<path d="M925,120 L925,280" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<path d="M80,135 L93,135 L93,185 L115,185 L115,135 L160,135 L160,185 L205,185 L205,185 L250,185 L250,135 L295,135 L295,185 L340,185 L340,185 L385,185 L385,185 L430,185 L430,185 L475,185 L475,185 L520,185 L520,185 L565,185 L565,135 L610,135 L610,185 L655,185 L655,135 L700,135 L700,185 L745,185 L745,185 L790,185 L790,135 L835,135 L835,135 L880,135 L880,185 L925,185 L925,185 L957,185 L957,135 L975,135" fill="none" stroke="#172b42" stroke-width="4" stroke-linejoin="round"/>
+<path d="M80,225 L107,225 L107,275 L129,275 L129,225 L150,225 L150,275 L174,275 L174,225 L195,225 L195,275 L219,275 L219,225 L240,225 L240,275 L264,275 L264,225 L285,225 L285,275 L309,275 L309,225 L330,225 L330,275 L354,275 L354,225 L375,225 L375,275 L399,275 L399,225 L420,225 L420,275 L444,275 L444,225 L465,225 L465,275 L489,275 L489,225 L510,225 L510,275 L534,275 L534,225 L555,225 L555,275 L579,275 L579,225 L600,225 L600,275 L624,275 L624,225 L645,225 L645,275 L669,275 L669,225 L690,225 L690,275 L714,275 L714,225 L735,225 L735,275 L759,275 L759,225 L780,225 L780,275 L804,275 L804,225 L825,225 L825,275 L849,275 L849,225 L870,225 L870,275 L894,275 L894,225 L915,225 L915,275 L941,275 L941,225 L975,225" fill="none" stroke="#172b42" stroke-width="4" stroke-linejoin="round"/>
+<path d="M119,300 L119,310 L426,310 L426,300" fill="none" stroke="#455870" stroke-width="2" stroke-linejoin="round"/>
+<text x="272.5" y="338" text-anchor="middle" fill="#172b42" font-weight="400" font-size="19">Adresse 0x48</text>
+<path d="M524,300 L524,310 L876,310 L876,300" fill="none" stroke="#455870" stroke-width="2" stroke-linejoin="round"/>
+<text x="700" y="338" text-anchor="middle" fill="#172b42" font-weight="400" font-size="19">Daten 0x53</text>
+<text x="452.5" y="338" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">W</text>
+<text x="497.5" y="338" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">ACK</text>
+<text x="902.5" y="338" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">ACK</text>
+<text x="89" y="338" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">Start</text>
+<text x="959" y="338" text-anchor="middle" fill="#172b42" font-weight="400" font-size="18">Stopp</text>
+</g>
+</svg>
