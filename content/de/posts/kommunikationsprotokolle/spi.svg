@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-labelledby="title desc">
+<title id="title">Das Byte 0x53 über SPI im Modus 0</title>
+<desc id="desc">CS geht auf Low. Bei jeder steigenden Flanke von SCK wird ein Bit übernommen. MOSI überträgt 0 1 0 1 0 0 1 1, MISO gleichzeitig 0 0 1 0 1 1 0 0.</desc>
+<rect width="1000" height="480" rx="14" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172b42">
+<rect x="40" y="27" width="22" height="20" rx="0" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="72" y="44" text-anchor="start" fill="#172b42" font-weight="400" font-size="20">Nutzdaten</text>
+<rect x="217.8" y="27" width="22" height="20" rx="0" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="249.8" y="44" text-anchor="start" fill="#172b42" font-weight="400" font-size="20">Antwort des Empfängers</text>
+<text x="40" y="112" text-anchor="start" fill="#172b42" font-weight="700" font-size="22">CS</text>
+<text x="40" y="192" text-anchor="start" fill="#172b42" font-weight="700" font-size="22">SCK</text>
+<text x="40" y="272" text-anchor="start" fill="#172b42" font-weight="700" font-size="22">MOSI</text>
+<text x="40" y="352" text-anchor="start" fill="#172b42" font-weight="700" font-size="22">MISO</text>
+<path d="M235,150 L235,378" fill="none" stroke="#8195a9" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="235" y="402" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">1</text>
+<path d="M325,150 L325,378" fill="none" stroke="#8195a9" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="325" y="402" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">2</text>
+<path d="M415,150 L415,378" fill="none" stroke="#8195a9" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="415" y="402" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">3</text>
+<path d="M505,150 L505,378" fill="none" stroke="#8195a9" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="505" y="402" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">4</text>
+<path d="M595,150 L595,378" fill="none" stroke="#8195a9" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="595" y="402" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">5</text>
+<path d="M685,150 L685,378" fill="none" stroke="#8195a9" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="685" y="402" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">6</text>
+<path d="M775,150 L775,378" fill="none" stroke="#8195a9" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="775" y="402" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">7</text>
+<path d="M865,150 L865,378" fill="none" stroke="#8195a9" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="865" y="402" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">8</text>
+<path d="M150,80 L170,80 L170,130 L930,130 L930,80 L960,80" fill="none" stroke="#172b42" stroke-width="4" stroke-linejoin="round"/>
+<path d="M150,210 L190,210 L235,210 L235,160 L280,160 L280,210 L325,210 L325,160 L370,160 L370,210 L415,210 L415,160 L460,160 L460,210 L505,210 L505,160 L550,160 L550,210 L595,210 L595,160 L640,160 L640,210 L685,210 L685,160 L730,160 L730,210 L775,210 L775,160 L820,160 L820,210 L865,210 L865,160 L910,160 L910,210 L960,210" fill="none" stroke="#172b42" stroke-width="4" stroke-linejoin="round"/>
+<rect x="191" y="240" width="88" height="50" rx="5" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="213" y="273" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="23">0</text>
+<rect x="281" y="240" width="88" height="50" rx="5" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="303" y="273" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="23">1</text>
+<rect x="371" y="240" width="88" height="50" rx="5" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="393" y="273" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="23">0</text>
+<rect x="461" y="240" width="88" height="50" rx="5" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="483" y="273" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="23">1</text>
+<rect x="551" y="240" width="88" height="50" rx="5" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="573" y="273" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="23">0</text>
+<rect x="641" y="240" width="88" height="50" rx="5" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="663" y="273" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="23">0</text>
+<rect x="731" y="240" width="88" height="50" rx="5" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="753" y="273" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="23">1</text>
+<rect x="821" y="240" width="88" height="50" rx="5" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="843" y="273" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="23">1</text>
+<rect x="191" y="320" width="88" height="50" rx="5" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="213" y="353" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">0</text>
+<rect x="281" y="320" width="88" height="50" rx="5" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="303" y="353" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">0</text>
+<rect x="371" y="320" width="88" height="50" rx="5" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="393" y="353" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">1</text>
+<rect x="461" y="320" width="88" height="50" rx="5" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="483" y="353" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">0</text>
+<rect x="551" y="320" width="88" height="50" rx="5" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="573" y="353" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">1</text>
+<rect x="641" y="320" width="88" height="50" rx="5" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="663" y="353" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">1</text>
+<rect x="731" y="320" width="88" height="50" rx="5" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="753" y="353" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">0</text>
+<rect x="821" y="320" width="88" height="50" rx="5" fill="#f2a600" stroke="none" stroke-width="2"/>
+<text x="843" y="353" text-anchor="middle" fill="#172b42" font-weight="700" font-size="23">0</text>
+<text x="40" y="452" text-anchor="start" fill="#172b42" font-weight="400" font-size="20">Modus 0: SCK ruht auf Low, gelesen wird bei der steigenden Flanke</text>
+<text x="40" y="402" text-anchor="start" fill="#455870" font-weight="400" font-size="18">Takt</text>
+</g>
+</svg>

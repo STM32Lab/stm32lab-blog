@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-labelledby="title desc">
+<title id="title">Time for eight data bytes</title>
+<desc id="desc">Bar chart: UART 694, CAN 222, I2C 203 and SPI 7 microseconds.</desc>
+<rect width="1000" height="400" rx="14" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172b42">
+<text x="40" y="48" text-anchor="start" fill="#172b42" font-weight="700" font-size="26">Time for 8 data bytes (calculated)</text>
+<path d="M250,88 L250,328" fill="none" stroke="#8195a9" stroke-width="2" stroke-linejoin="round"/>
+<text x="250" y="356" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">0</text>
+<path d="M341.429,88 L341.429,328" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="341.429" y="356" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">100</text>
+<path d="M432.857,88 L432.857,328" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="432.857" y="356" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">200</text>
+<path d="M524.286,88 L524.286,328" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="524.286" y="356" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">300</text>
+<path d="M615.714,88 L615.714,328" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="615.714" y="356" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">400</text>
+<path d="M707.143,88 L707.143,328" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="707.143" y="356" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">500</text>
+<path d="M798.571,88 L798.571,328" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="798.571" y="356" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">600</text>
+<path d="M890,88 L890,328" fill="none" stroke="#d2dde9" stroke-width="1" stroke-linejoin="round"/>
+<text x="890" y="356" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">700</text>
+<text x="935" y="356" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">µs</text>
+<path d="M250,106 h630.921 q4,0 4,4 v16 q0,4 -4,4 h-630.921 z" fill="#235899"/>
+<text x="234" y="115" text-anchor="end" fill="#172b42" font-weight="700" font-size="21">UART</text>
+<text x="234" y="136" text-anchor="end" fill="#455870" font-weight="400" font-size="16">115200 baud</text>
+<text x="894.921" y="125" text-anchor="start" fill="#172b42" font-weight="700" font-size="21">694 µs</text>
+<path d="M250,163 h198.971 q4,0 4,4 v16 q0,4 -4,4 h-198.971 z" fill="#235899"/>
+<text x="234" y="172" text-anchor="end" fill="#172b42" font-weight="700" font-size="21">CAN</text>
+<text x="234" y="193" text-anchor="end" fill="#455870" font-weight="400" font-size="16">500 kbit/s</text>
+<text x="462.971" y="182" text-anchor="start" fill="#172b42" font-weight="700" font-size="21">222 µs</text>
+<path d="M250,220 h181.143 q4,0 4,4 v16 q0,4 -4,4 h-181.143 z" fill="#235899"/>
+<text x="234" y="229" text-anchor="end" fill="#172b42" font-weight="700" font-size="21">I2C</text>
+<text x="234" y="250" text-anchor="end" fill="#455870" font-weight="400" font-size="16">400 kbit/s</text>
+<text x="445.143" y="239" text-anchor="start" fill="#172b42" font-weight="700" font-size="21">203 µs</text>
+<path d="M250,277 h3.25079 q3.2507936507936503,0 3.2507936507936503,3.2507936507936503 v17.4984 q0,3.2507936507936503 -3.2507936507936503,3.2507936507936503 h-3.25079 z" fill="#235899"/>
+<text x="234" y="286" text-anchor="end" fill="#172b42" font-weight="700" font-size="21">SPI</text>
+<text x="234" y="307" text-anchor="end" fill="#455870" font-weight="400" font-size="16">9 Mbit/s</text>
+<text x="266.502" y="296" text-anchor="start" fill="#172b42" font-weight="700" font-size="21">7 µs</text>
+</g>
+</svg>

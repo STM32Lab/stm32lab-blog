@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="860" viewBox="0 0 1000 860" role="img" aria-labelledby="title desc">
+<title id="title">Wiring of UART, SPI, I2C and CAN</title>
+<desc id="desc">UART connects two partners with crossed wires. SPI shares three lines and needs one select line per device. I2C puts all devices on two lines with pull-ups. CAN connects several nodes through transceivers and a pair of wires with 120 ohms at both ends.</desc>
+<rect width="1000" height="860" rx="14" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172b42">
+<rect x="20" y="20" width="470" height="400" rx="10" fill="#ffffff" stroke="#d2dde9" stroke-width="2"/>
+<text x="42" y="60" text-anchor="start" fill="#172b42" font-weight="700" font-size="27">UART</text>
+<text x="42" y="90" text-anchor="start" fill="#455870" font-weight="400" font-size="19">2 wires, 2 partners</text>
+<rect x="42" y="150" width="120" height="190" rx="8" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="102" y="252" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="19">STM32</text>
+<rect x="348" y="150" width="120" height="190" rx="8" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="408" y="240" text-anchor="middle" fill="#172b42" font-weight="700" font-size="19">USB</text>
+<text x="408" y="264" text-anchor="middle" fill="#172b42" font-weight="700" font-size="19">adapter</text>
+<path d="M162,205 L340,205" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M348,205 l-14,-8 l0,16 z" fill="#172b42"/>
+<path d="M348,285 L170,285" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M162,285 l14,-8 l0,16 z" fill="#172b42"/>
+<text x="172" y="195" text-anchor="start" fill="#455870" font-weight="400" font-size="19">TX</text>
+<text x="338" y="195" text-anchor="end" fill="#455870" font-weight="400" font-size="19">RX</text>
+<text x="172" y="275" text-anchor="start" fill="#455870" font-weight="400" font-size="19">RX</text>
+<text x="338" y="275" text-anchor="end" fill="#455870" font-weight="400" font-size="19">TX</text>
+<rect x="510" y="20" width="470" height="400" rx="10" fill="#ffffff" stroke="#d2dde9" stroke-width="2"/>
+<text x="532" y="60" text-anchor="start" fill="#172b42" font-weight="700" font-size="27">SPI</text>
+<text x="532" y="90" text-anchor="start" fill="#455870" font-weight="400" font-size="19">3 wires + 1 per device</text>
+<rect x="532" y="130" width="120" height="260" rx="8" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="592" y="267" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="19">STM32</text>
+<rect x="838" y="130" width="120" height="105" rx="8" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="898" y="189.5" text-anchor="middle" fill="#172b42" font-weight="700" font-size="19">Display</text>
+<rect x="838" y="285" width="120" height="105" rx="8" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="898" y="344.5" text-anchor="middle" fill="#172b42" font-weight="700" font-size="19">Flash</text>
+<path d="M652,260 L815,260" fill="none" stroke="#172b42" stroke-width="6" stroke-linejoin="round"/>
+<path d="M838,210 L815,210 L815,310 L838,310" fill="none" stroke="#172b42" stroke-width="6" stroke-linejoin="round"/>
+<text x="662" y="248" text-anchor="start" fill="#455870" font-weight="400" font-size="16">SCK, MOSI, MISO</text>
+<path d="M652,160 L830,160" fill="none" stroke="#235899" stroke-width="3" stroke-linejoin="round"/>
+<path d="M838,160 l-14,-8 l0,16 z" fill="#235899"/>
+<path d="M652,365 L830,365" fill="none" stroke="#235899" stroke-width="3" stroke-linejoin="round"/>
+<path d="M838,365 l-14,-8 l0,16 z" fill="#235899"/>
+<text x="662" y="151" text-anchor="start" fill="#455870" font-weight="400" font-size="19">CS 1</text>
+<text x="662" y="356" text-anchor="start" fill="#455870" font-weight="400" font-size="19">CS 2</text>
+<rect x="20" y="440" width="470" height="400" rx="10" fill="#ffffff" stroke="#d2dde9" stroke-width="2"/>
+<text x="42" y="480" text-anchor="start" fill="#172b42" font-weight="700" font-size="27">I2C</text>
+<text x="42" y="510" text-anchor="start" fill="#455870" font-weight="400" font-size="19">2 wires, selected by address</text>
+<text x="435" y="548" text-anchor="middle" fill="#455870" font-weight="400" font-size="19">3.3 V</text>
+<path d="M405,558 L465,558" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M420,558 L420,635" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<rect x="412" y="572" width="16" height="42" rx="0" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<circle cx="420" cy="635" r="5" fill="#172b42"/>
+<path d="M450,558 L450,675" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<rect x="442" y="572" width="16" height="42" rx="0" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<circle cx="450" cy="675" r="5" fill="#172b42"/>
+<path d="M90,635 L465,635" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M90,675 L465,675" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<text x="80" y="642" text-anchor="end" fill="#455870" font-weight="400" font-size="19">SCL</text>
+<text x="80" y="682" text-anchor="end" fill="#455870" font-weight="400" font-size="19">SDA</text>
+<text x="400" y="600" text-anchor="end" fill="#455870" font-weight="400" font-size="18">Pull-ups</text>
+<rect x="42" y="730" width="134" height="85" rx="8" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="109" y="779.5" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="19">STM32</text>
+<path d="M87,635 L87,730" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="87" cy="635" r="5" fill="#172b42"/>
+<path d="M131,675 L131,730" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="131" cy="675" r="5" fill="#172b42"/>
+<rect x="188" y="730" width="134" height="85" rx="8" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="255" y="767.5" text-anchor="middle" fill="#172b42" font-weight="700" font-size="19">Sensor</text>
+<text x="255" y="791.5" text-anchor="middle" fill="#172b42" font-weight="400" font-size="19">0x48</text>
+<path d="M233,635 L233,730" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="233" cy="635" r="5" fill="#172b42"/>
+<path d="M277,675 L277,730" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="277" cy="675" r="5" fill="#172b42"/>
+<rect x="334" y="730" width="134" height="85" rx="8" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="401" y="767.5" text-anchor="middle" fill="#172b42" font-weight="700" font-size="19">EEPROM</text>
+<text x="401" y="791.5" text-anchor="middle" fill="#172b42" font-weight="400" font-size="19">0x50</text>
+<path d="M379,635 L379,730" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="379" cy="635" r="5" fill="#172b42"/>
+<path d="M423,675 L423,730" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="423" cy="675" r="5" fill="#172b42"/>
+<rect x="510" y="440" width="470" height="400" rx="10" fill="#ffffff" stroke="#d2dde9" stroke-width="2"/>
+<text x="532" y="480" text-anchor="start" fill="#172b42" font-weight="700" font-size="27">CAN</text>
+<text x="532" y="510" text-anchor="start" fill="#455870" font-weight="400" font-size="19">2 wires, nodes with equal rights</text>
+<path d="M552,580 L938,580" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M552,640 L938,640" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<text x="672" y="570" text-anchor="middle" fill="#455870" font-weight="400" font-size="19">CANH</text>
+<text x="672" y="630" text-anchor="middle" fill="#455870" font-weight="400" font-size="19">CANL</text>
+<path d="M552,580 L552,640" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<rect x="544" y="589" width="16" height="42" rx="0" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<text x="552" y="570" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">120 Ω</text>
+<path d="M938,580 L938,640" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<rect x="930" y="589" width="16" height="42" rx="0" fill="#ffffff" stroke="#172b42" stroke-width="3"/>
+<text x="938" y="570" text-anchor="middle" fill="#455870" font-weight="400" font-size="18">120 Ω</text>
+<rect x="532" y="685" width="134" height="38" rx="6" fill="#ffffff" stroke="#8195a9" stroke-width="2"/>
+<text x="599" y="710" text-anchor="middle" fill="#172b42" font-weight="400" font-size="17">Transceiver</text>
+<path d="M582,723 L582,758 M616,723 L616,758" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<rect x="532" y="758" width="134" height="57" rx="8" fill="#235899" stroke="none" stroke-width="2"/>
+<text x="599" y="793.5" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="19">STM32</text>
+<path d="M582,580 L582,685" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="582" cy="580" r="5" fill="#172b42"/>
+<path d="M616,640 L616,685" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="616" cy="640" r="5" fill="#172b42"/>
+<rect x="678" y="685" width="134" height="38" rx="6" fill="#ffffff" stroke="#8195a9" stroke-width="2"/>
+<text x="745" y="710" text-anchor="middle" fill="#172b42" font-weight="400" font-size="17">Transceiver</text>
+<path d="M728,723 L728,758 M762,723 L762,758" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<rect x="678" y="758" width="134" height="57" rx="8" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="745" y="793.5" text-anchor="middle" fill="#172b42" font-weight="700" font-size="19">Node 2</text>
+<path d="M728,580 L728,685" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="728" cy="580" r="5" fill="#172b42"/>
+<path d="M762,640 L762,685" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="762" cy="640" r="5" fill="#172b42"/>
+<rect x="824" y="685" width="134" height="38" rx="6" fill="#ffffff" stroke="#8195a9" stroke-width="2"/>
+<text x="891" y="710" text-anchor="middle" fill="#172b42" font-weight="400" font-size="17">Transceiver</text>
+<path d="M874,723 L874,758 M908,723 L908,758" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<rect x="824" y="758" width="134" height="57" rx="8" fill="#cdd9e7" stroke="none" stroke-width="2"/>
+<text x="891" y="793.5" text-anchor="middle" fill="#172b42" font-weight="700" font-size="19">Node 3</text>
+<path d="M874,580 L874,685" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="874" cy="580" r="5" fill="#172b42"/>
+<path d="M908,640 L908,685" fill="none" stroke="#172b42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="908" cy="640" r="5" fill="#172b42"/>
+</g>
+</svg>
