@@ -8,6 +8,7 @@ params:
   nr: "003"
 description: "Was nach dem Reset im STM32F103 eingestellt ist, warum ein Port erst einen Takt braucht, wie ein Pin zum Ausgang wird und was Arduino davon abnimmt."
 tags: ["STM32F103", "GPIO", "Takt", "Arduino", "Grundlagen"]
+categories: ["Einstieg"]
 ---
 
 Mit Arduino reichen zwei Zeilen, und die LED leuchtet. Wer am STM32F103 direkt in das passende Register schreibt, sieht dagegen erst einmal nichts:

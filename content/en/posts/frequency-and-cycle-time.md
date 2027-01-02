@@ -8,6 +8,7 @@ params:
   nr: "001"
 description: "Converting frequencies to cycle times, with examples for the STM32F103: flash, SysTick, timers, UART and measuring time."
 tags: ["STM32F103", "Clock", "Basics"]
+categories: ["Clock and Time"]
 math:
   enable: true
 ---

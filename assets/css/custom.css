@@ -8,3 +8,23 @@
   margin-left: auto;
   margin-right: auto;
 }
+
+/* Posts by topic: show long titles completely instead of cutting them off. */
+.topics .archive-item {
+  align-items: baseline;
+  gap: 1rem;
+  margin: .5rem 0;
+}
+
+.topics .archive-item-link {
+  white-space: normal;
+}
+
+.topics .archive-item-date {
+  flex-shrink: 0;
+  width: auto;
+}
+
+.topics .topic-text {
+  margin: 0 0 .75rem;
+}

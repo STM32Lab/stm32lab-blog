@@ -1,0 +1,33 @@
+{{- /* The page /posts/: all posts grouped by topic, oldest first.
+       Topics and their order: content/<language>/posts/_index.md */ -}}
+{{- define "title" }}{{ .Title }} - {{ .Site.Title }}{{ end -}}
+
+{{- define "topic-posts" -}}
+    {{- range . -}}
+        <article class="archive-item">
+            <a href="{{ .RelPermalink }}" class="archive-item-link">{{ .Title }}</a>
+            <span class="archive-item-date">{{ .Date.Format "2006-01-02" }}</span>
+        </article>
+    {{- end -}}
+{{- end -}}
+
+{{- define "content" -}}
+    {{- $rest := .RegularPages.ByDate -}}
+    <div class="page archive topics">
+        <h2 class="single-title title-pulse">{{ .Title }}</h2>
+        {{- range $topic := .Params.topics -}}
+            {{- /* A topic without published posts stays hidden. */ -}}
+            {{- with where $rest "Params.categories" "intersect" (slice $topic.name) -}}
+                {{- $rest = complement . $rest -}}
+                <h3 class="group-title">{{ $topic.name }}</h3>
+                <p class="topic-text">{{ $topic.text }}</p>
+                {{- template "topic-posts" . -}}
+            {{- end -}}
+        {{- end -}}
+        {{- /* Posts without a known topic, so that none gets lost. */ -}}
+        {{- with $rest -}}
+            <h3 class="group-title">{{ $.Params.other }}</h3>
+            {{- template "topic-posts" . -}}
+        {{- end -}}
+    </div>
+{{- end -}}

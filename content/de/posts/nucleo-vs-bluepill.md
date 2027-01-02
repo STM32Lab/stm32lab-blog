@@ -12,6 +12,7 @@ params:
     maxShownLines: 60
 description: "Was Nucleo-F103RB und Blue Pill unterscheidet, wie sich C6 und C8 unterscheiden, woran ein Clone zu erkennen ist und warum ein sicheres Original auf den Tisch gehört."
 tags: ["STM32F103", "Nucleo", "Blue Pill", "Hardware", "Grundlagen"]
+categories: ["Einstieg"]
 ---
 
 Eine Funktion braucht auf dem Nucleo 13,89 µs, auf der Blue Pill 14,10 µs. Beide Controller sollen mit 72 MHz laufen. Liegt der Unterschied am Takt, am Chip oder an der Messung?

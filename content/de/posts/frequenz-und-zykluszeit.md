@@ -8,6 +8,7 @@ params:
   nr: "001"
 description: "Frequenzen in Zykluszeiten umrechnen, mit Beispielen für den STM32F103: Flash, SysTick, Timer, UART und Zeitmessung."
 tags: ["STM32F103", "Takt", "Grundlagen"]
+categories: ["Takt und Zeit"]
 math:
   enable: true
 ---

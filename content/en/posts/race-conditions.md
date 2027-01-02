@@ -11,6 +11,7 @@ params:
     maxShownLines: 80
 description: "How a counted pulse gets lost on the STM32F103, what volatile does, and how to reproduce the bug on purpose with PendSV."
 tags: ["STM32F103", "Interrupts", "Race Conditions", "GPIO", "Basics"]
+categories: ["Debugging"]
 ---
 
 A wheel is turning. A sensor delivers one pulse per tooth, and with every pulse the STM32F103 increments a variable. Eight pulses arrive, and the interrupt handler runs eight times. Yet the main program counts only seven.

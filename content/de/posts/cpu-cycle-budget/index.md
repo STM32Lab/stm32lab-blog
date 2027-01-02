@@ -14,6 +14,7 @@ params:
     enable: true
 description: "Wie viele Takte bleiben einem Regler auf dem STM32F103? Ausführungszeit, Antwortzeit und Rechenzeitreserve an einem Beispiel mit DWT und PendSV."
 tags: ["STM32F103", "Echtzeit", "Interrupts", "DWT", "Grundlagen"]
+categories: ["Takt und Zeit"]
 ---
 
 Ein Regler bekommt jede Millisekunde einen neuen Messwert. Für die Berechnung braucht er 600 µs. Wie viel Zeit ist noch übrig?
