@@ -7,6 +7,9 @@ defaultContentLanguage = 'de'
 # Every language gets its own folder: /de/ and /en/.
 defaultContentLanguageInSubdir = true
 
+# Keep topic names as written (Hugo would make "Takt Und Zeit").
+capitalizeListTitles = false
+
 # Posts use # for chapters and ## for sections, list both in the table of contents.
 [markup.tableOfContents]
   startLevel = 1
@@ -43,6 +46,10 @@ defaultContentLanguageInSubdir = true
     [languages.de.params.home.profile]
       # The line that is typed out under the title.
       subtitle = 'Low-Level-Firmware'
+  # Menu entry at the top, leads to the posts sorted by topic.
+  [[languages.de.menus.main]]
+    name = 'Beiträge'
+    pageRef = '/posts'
 
 [languages.en]
   label = 'English'
@@ -54,3 +61,7 @@ defaultContentLanguageInSubdir = true
     description = 'STM32 and ARM at register level'
     [languages.en.params.home.profile]
       subtitle = 'Low-level firmware'
+  # Menu entry at the top, leads to the posts sorted by topic.
+  [[languages.en.menus.main]]
+    name = 'Posts'
+    pageRef = '/posts'

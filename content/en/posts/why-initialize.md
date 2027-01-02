@@ -8,6 +8,7 @@ params:
   nr: "003"
 description: "What is configured in the STM32F103 after reset, why a port needs a clock first, how a pin becomes an output and what Arduino takes care of."
 tags: ["STM32F103", "GPIO", "Clock", "Arduino", "Basics"]
+categories: ["Getting Started"]
 ---
 
 With Arduino, two lines are enough and the LED lights up. Writing directly to the matching register of the STM32F103, on the other hand, shows nothing at first:

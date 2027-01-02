@@ -11,6 +11,7 @@ params:
     maxShownLines: 60
 description: "Was macht der Compiler aus einer Zeile C für den STM32F103? Mit objdump und GDB einen GPIO-Zugriff lesen und herausfinden, warum eine Warteschleife hängen bleibt."
 tags: ["STM32F103", "Disassembly", "Assembler", "GDB", "Grundlagen"]
+categories: ["Fehlersuche"]
 ---
 
 Die LED auf der Blue Pill soll leuchten. Der Pin ist schon als Ausgang eingerichtet. Es fehlt noch eine Zeile.

@@ -12,6 +12,7 @@ params:
     maxShownLines: 60
 description: "Vier Schnittstellen des STM32F103 im Vergleich: Leitungen, Rahmen, Tempo und typische Fehler. Mit demselben Byte auf UART, SPI, I2C und CAN."
 tags: ["STM32F103", "UART", "SPI", "I2C", "CAN", "Grundlagen"]
+categories: ["Schnittstellen"]
 ---
 
 Ein Temperatursensor, ein Display, ein PC und eine Motorsteuerung am anderen Ende der Maschine sollen mit demselben STM32 reden. Am Ende geht es immer um Bytes. Trotzdem hängt jeder dieser vier Partner meist an einer anderen Schnittstelle.

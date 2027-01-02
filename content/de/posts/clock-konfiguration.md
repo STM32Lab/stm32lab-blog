@@ -12,6 +12,7 @@ params:
     maxShownLines: 150
 description: "HSI, HSE, PLL, Ready-Flags, Wait States und Prefetch am STM32F103: was hinter der Reihenfolge steckt und was davon beim F411 und C562 gleich bleibt."
 tags: ["STM32F103", "Takt", "RCC", "Flash", "Grundlagen"]
+categories: ["Takt und Zeit"]
 ---
 
 Nach dem Reset läuft der STM32F103 mit 8 MHz. Erlaubt sind 72 MHz. Dazwischen liegen nur wenige Registerzugriffe, aber ihre Reihenfolge ist nicht beliebig. Ausgerechnet der erste wichtige Schritt hat mit dem Takt scheinbar nichts zu tun:

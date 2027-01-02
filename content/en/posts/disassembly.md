@@ -11,6 +11,7 @@ params:
     maxShownLines: 60
 description: "What does the compiler turn one line of C into for the STM32F103? Reading a GPIO access with objdump and GDB, and finding out why a wait loop gets stuck."
 tags: ["STM32F103", "Disassembly", "Assembly", "GDB", "Basics"]
+categories: ["Debugging"]
 ---
 
 The LED on the Blue Pill should light up. The pin is already configured as an output. Only one line is missing.

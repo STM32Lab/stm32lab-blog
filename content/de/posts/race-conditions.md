@@ -11,6 +11,7 @@ params:
     maxShownLines: 80
 description: "Wie beim STM32F103 ein gezählter Impuls verloren geht, was volatile bewirkt und wie sich der Fehler mit PendSV gezielt nachstellen lässt."
 tags: ["STM32F103", "Interrupts", "Race Conditions", "GPIO", "Grundlagen"]
+categories: ["Fehlersuche"]
 ---
 
 Ein Rad dreht sich. Ein Sensor liefert bei jedem Zahn einen Impuls, und bei jedem Impuls zählt der STM32F103 eine Variable hoch. Acht Impulse kommen an, die Interrupt-Routine läuft achtmal. Das Hauptprogramm zählt trotzdem nur sieben.

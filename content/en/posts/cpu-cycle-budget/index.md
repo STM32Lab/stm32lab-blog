@@ -14,6 +14,7 @@ params:
     enable: true
 description: "How many cycles does a controller have on the STM32F103? Execution time, response time and timing margin in one example with DWT and PendSV."
 tags: ["STM32F103", "Real-Time", "Interrupts", "DWT", "Basics"]
+categories: ["Clock and Time"]
 ---
 
 A controller receives a new measured value every millisecond. It needs 600 µs for the calculation. How much time is left?

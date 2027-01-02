@@ -12,6 +12,7 @@ params:
     maxShownLines: 60
 description: "Four interfaces of the STM32F103 compared: wires, frames, speed and typical mistakes. With the same byte on UART, SPI, I2C and CAN."
 tags: ["STM32F103", "UART", "SPI", "I2C", "CAN", "Basics"]
+categories: ["Interfaces"]
 ---
 
 A temperature sensor, a display, a PC and a motor controller at the far end of the machine should all talk to the same STM32. In the end, it is always about bytes. Still, each of these four partners usually sits on a different interface.

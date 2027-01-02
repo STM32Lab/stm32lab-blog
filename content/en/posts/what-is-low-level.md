@@ -8,6 +8,7 @@ params:
   nr: "002"
 description: "From the register to the application: which layers exist, what abstraction costs on the STM32F103 and how automotive software is structured."
 tags: ["STM32F103", "Low-Level", "HAL", "AUTOSAR", "Basics"]
+categories: ["Getting Started"]
 ---
 
 In the test program for this post, the STM32F103 switches on an LED with three machine instructions. Through ST's HAL library, the same task takes eight. In both cases the pin is already configured as an output. Where do the five extra instructions come from, and when do they matter?

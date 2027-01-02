@@ -12,6 +12,7 @@ params:
     maxShownLines: 150
 description: "HSI, HSE, PLL, ready flags, wait states and prefetch on the STM32F103: the reason behind the order, and what stays the same on the F411 and C562."
 tags: ["STM32F103", "Clock", "RCC", "Flash", "Basics"]
+categories: ["Clock and Time"]
 ---
 
 After reset, the STM32F103 runs at 8 MHz. It is allowed to run at 72 MHz. Only a few register accesses lie in between, but their order matters. The first important step does not even seem to be about the clock:

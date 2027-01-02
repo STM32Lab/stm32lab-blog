@@ -8,6 +8,7 @@ params:
   nr: "002"
 description: "Vom Register bis zur Anwendung: welche Schichten es gibt, was Abstraktion am STM32F103 kostet und wie Automotive-Software aufgebaut ist."
 tags: ["STM32F103", "Low-Level", "HAL", "AUTOSAR", "Grundlagen"]
+categories: ["Einstieg"]
 ---
 
 Im Testprogramm zu diesem Beitrag schaltet der STM32F103 eine LED mit drei Maschinenbefehlen ein. Über die HAL-Bibliothek von ST sind es für dieselbe Aufgabe acht. Der Pin ist in beiden Fällen schon als Ausgang eingerichtet. Woher kommen die fünf zusätzlichen Befehle, und wann spielen sie eine Rolle?
